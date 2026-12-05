@@ -56,7 +56,28 @@ button {
 button:hover {
   background-color: #087a3e;
 }
+/* Navigation link styled like a button */
+nav a {
+  display: inline-block;
+  font-size: 18px;
+  padding: 10px 24px;
+  background-color: #174D38;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+  margin: 8px;
+  transition: background-color 0.3s ease;
+}
 
+nav a:hover {
+  background-color: #087a3e;
+}
+
+nav a:focus-visible {
+  outline: 3px solid #087a3e;
+  outline-offset: 3px;
+}
 button:focus-visible,
 input:focus-visible,
 textarea:focus-visible {
