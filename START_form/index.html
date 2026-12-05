@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<!-- DEV.140 · Week 9 · Lecture 17 · START (slide 9): a sign-up form with 4 fields, ready for validation. -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Sign Up</h1>
+    <nav>
+    <a href="weather.html">South Dakota Weather</a>
+</nav>
+    <form id="signup-form">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" required aria-describedby="name-error">
+      <p class="error" id="name-error" aria-live="polite"></p>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required aria-describedby="email-error">
+      <p class="error" id="email-error" aria-live="polite"></p>
+
+      <label for="age">Age (optional)</label>
+      <input type="number" id="age" name="age" min="13" max="120">
+      <p class="error" id="age-error" aria-live="polite"></p>
+
+      <label for="message">Why are you signing up?</label>
+      <textarea id="message" name="message" rows="3" required aria-describedby="message-error"></textarea>
+      <p class="error" id="message-error" aria-live="polite"></p>
+
+      <button type="submit">Sign up</button>
+      <p id="form-status" aria-live="polite"></p>
+    </form>
+  </main>
+  <!-- The script goes LAST: build the house first, then turn on the electricity. -->
+  <script src="script.js"></script>
+</body>
+</html>
