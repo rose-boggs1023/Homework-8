@@ -35,9 +35,7 @@ img {
   height: auto;
 }
 
-main {
-  padding: 24px;
-}
+
 
 section {
   margin-bottom: 32px;
@@ -113,6 +111,7 @@ form {
   max-width: 480px;
 }
 
+/* Form field styling */
 input[type="text"],
 input[type="email"],
 input[type="number"],
@@ -120,15 +119,19 @@ textarea {
   display: block;
   width: 100%;
   font-size: 18px;
-  padding: 8px;
-  margin-bottom: 8px;
-  border: 2px solid #5b6472;
-  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 12px;
+  background-color: #ffffff;
+  border: 2px solid #d6d0c5;
+  border-radius: 10px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
 }
 
-textarea:focus-visible {
-  outline: 3px solid #0e9c93;
-  outline-offset: 2px;
+/* Focus effect */
+input:focus,
+textarea:focus {
+  border-color: #087a3e;
+  box-shadow: 0 0 0 3px rgba(8, 122, 62, 0.12);
 }
 
 [aria-invalid="true"] {
@@ -143,12 +146,12 @@ textarea:focus-visible {
 }
 
 fieldset {
-  border: 2px solid #d6dbe4;
-  border-radius: 8px;
-  padding: 16px;
+  background-color: #faf8f3;
+  border: 1px solid #d6d0c5;
+  border-radius: 12px;
+  padding: 24px;
   margin: 0 0 16px;
 }
-
 fieldset label {
   display: inline;
   font-weight: 400;
