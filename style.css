@@ -63,3 +63,10 @@ nav a:hover {
   line-height: 1.6;
   margin-bottom: 35px;
 }
+.welcome {
+  color: #087a3e;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 10px;
+}
