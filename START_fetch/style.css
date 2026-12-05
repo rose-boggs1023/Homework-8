@@ -6,33 +6,43 @@ body {
   font-family: 'Inter', sans-serif;
   font-size: 18px;
   line-height: 1.6;
-  background-color: #ffffff;
-  color: #16233f;
+  background-color: #F5F1E9;
+  color: #292929;
   margin: 0;
 }
 
 h1, h2, h3 {
   font-family: 'Poppins', sans-serif;
   line-height: 1.2;
+  color: #174D38;
 }
 
 header {
   padding: 24px;
-  border-bottom: 4px solid #0e9c93;
+  background-color: #ffffff;
+  border-bottom: 4px solid #087a3e;
 }
-
 main {
   max-width: 800px;
-  padding: 0 24px 32px;
+  padding: 32px 24px;
+  margin: 30px auto;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
 }
-
+}
 img {
   max-width: 100%;
   height: auto;
 }
 
 main {
-  padding: 24px;
+  max-width: 800px;
+  padding: 32px 24px;
+  margin: 30px auto;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
 }
 
 section {
@@ -41,18 +51,22 @@ section {
 
 button {
   font-size: 18px;
-  padding: 8px 24px;
+  padding: 10px 24px;
   border: none;
   border-radius: 8px;
-  background-color: #16233f;
+  background-color: #174D38;
   color: #ffffff;
   cursor: pointer;
   margin-right: 8px;
+  transition: background-color 0.3s ease;
 }
 
+button:hover {
+  background-color: #087a3e;
+}
 button:focus-visible,
 input:focus-visible {
-  outline: 3px solid #0e9c93;
+  outline: 3px solid #087a3e;
   outline-offset: 2px;
 }
 
@@ -71,11 +85,11 @@ input[type="text"] {
 
 /* JavaScript only adds and removes these "stickers". The looks live here, in CSS. */
 .highlight {
-  background-color: #fff3c4;
+  background-color: #faf8f3;
   padding: 8px;
-  border-left: 4px solid #d97a2b;
+  border-left: 4px solid #087a3e;
+  border-radius: 6px;
 }
-
 body.dark {
   background-color: #16233f;
   color: #f5f7fb;
@@ -148,7 +162,7 @@ fieldset label {
 #form-status,
 #temp {
   font-weight: 600;
-  color: #1e7b34;
+  color: #174D38;
 }
 
 .big-number {
