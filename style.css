@@ -158,3 +158,15 @@ nav a:hover {
     font-size: 28px;
   }
 }
+/* Footer */
+footer {
+  text-align: center;
+  margin: 30px auto;
+  color: #666666;
+  font-size: 13px;
+}
+
+footer p {
+  margin: 5px;
+  font-size: 13px;
+}
