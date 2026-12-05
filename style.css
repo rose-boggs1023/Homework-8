@@ -18,6 +18,22 @@ main {
   background-color: #ffffff;
   border-radius: 12px;
   text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+  /* Heading accent */
+h1::after {
+  content: "";
+  display: block;
+  width: 65px;
+  height: 4px;
+  background-color: #087a3e;
+  margin: 15px auto;
+  border-radius: 5px;
+}
+
+/* Smoother card corners */
+.project-card {
+  border-radius: 16px;
+}
 }
 /* Heading */
 h1 {
